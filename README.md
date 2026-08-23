@@ -1,4 +1,4 @@
-# College Study Assistant
+# Pathway Learning: A Conditional Retrieval System
 
 A topic-aware, conditional Retrieval-Augmented Generation (RAG) assistant built with LangGraph. The system classifies each student query by intent, retrieves context from the appropriate topic-specific knowledge base, and generates a structured response tailored to that intent.
 
